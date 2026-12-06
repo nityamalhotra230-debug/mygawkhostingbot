@@ -3,10 +3,10 @@
   "bot-account": {
     "username": "technoblade",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
-    "ip": "Earthloner-si10.aternos.me",
+    "ip": "Earthloner-si10.aternos.me:60978",
     "port": 19132,
     "version": "26.3",
     "try-creative": false
